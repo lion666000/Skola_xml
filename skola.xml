@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<skola nazev="Gymnazium Praha">
+    <trida nazev="3A">
+        <zak>
+            <jmeno>Petr Novak</jmeno>
+            <predmety>
+                <predmet>
+                    <nazev>Matematika</nazev>
+                    <znamka>1</znamka>
+                </predmet>
+                <predmet>
+                    <nazev>Cesky jazyk</nazev>
+                    <znamka>2</znamka>
+                </predmet>
+                <predmet>
+                    <nazev>Informatika</nazev>
+                    <znamka>1</znamka>
+                </predmet>
+            </predmety>
+        </zak>
+        <zak>
+            <jmeno>Jana Svobodova</jmeno>
+            <predmety>
+                <predmet>
+                    <nazev>Matematika</nazev>
+                    <znamka>3</znamka>
+                </predmet>
+                <predmet>
+                    <nazev>Cesky jazyk</nazev>
+                    <znamka>1</znamka>
+                </predmet>
+                <predmet>
+                    <nazev>Informatika</nazev>
+                    <znamka>2</znamka>
+                </predmet>
+            </predmety>
+        </zak>
+        <zak>
+            <jmeno>Martin Kral</jmeno>
+            <predmety>
+                <predmet>
+                    <nazev>Matematika</nazev>
+                    <znamka>2</znamka>
+                </predmet>
+                <predmet>
+                    <nazev>Cesky jazyk</nazev>
+                    <znamka>4</znamka>
+                </predmet>
+                <predmet>
+                    <nazev>Informatika</nazev>
+                    <znamka>1</znamka>
+                </predmet>
+            </predmety>
+        </zak>
+    </trida>
+    <trida nazev="3B">
+        <zak>
+            <jmeno>Lucie Horakova</jmeno>
+            <predmety>
+                <predmet>
+                    <nazev>Matematika</nazev>
+                    <znamka>1</znamka>
+                </predmet>
+                <predmet>
+                    <nazev>Cesky jazyk</nazev>
+                    <znamka>2</znamka>
+                </predmet>
+                <predmet>
+                    <nazev>Informatika</nazev>
+                    <znamka>3</znamka>
+                </predmet>
+            </predmety>
+        </zak>
+        <zak>
+            <jmeno>Tomas Cerny</jmeno>
+            <predmety>
+                <predmet>
+                    <nazev>Matematika</nazev>
+                    <znamka>4</znamka>
+                </predmet>
+                <predmet>
+                    <nazev>Cesky jazyk</nazev>
+                    <znamka>3</znamka>
+                </predmet>
+                <predmet>
+                    <nazev>Informatika</nazev>
+                    <znamka>5</znamka>
+                </predmet>
+            </predmety>
+        </zak>
+        <zak>
+            <jmeno>Barbora Maskova</jmeno>
+            <predmety>
+                <predmet>
+                    <nazev>Matematika</nazev>
+                    <znamka>2</znamka>
+                </predmet>
+                <predmet>
+                    <nazev>Cesky jazyk</nazev>
+                    <znamka>1</znamka>
+                </predmet>
+                <predmet>
+                    <nazev>Informatika</nazev>
+                    <znamka>2</znamka>
+                </predmet>
+            </predmety>
+        </zak>
+    </trida>
+</skola>
